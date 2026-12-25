@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body {
+    font-family: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+    color: #f8fafc;
+    background-color: #090d16;
+    min-height: 100vh;
+  }
+}
